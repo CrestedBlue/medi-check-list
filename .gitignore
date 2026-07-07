@@ -1,0 +1,17 @@
+# Build outputs
+*.app
+*.app/
+
+# Xcode
+.DS_Store
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Swift
+.build/
+.swiftpm/
+
+# Misc
+*.log
+.env
